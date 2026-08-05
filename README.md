@@ -31,7 +31,6 @@ project-folder/
 │── style.css
 │── app.js
 │── api.php
-│── config.php   ← stores your API key
 └── README.md
 ```
 
